@@ -15,11 +15,11 @@ class DefaultUsersSeeder extends Seeder
     {
         // Create default admin user
         User::firstOrCreate(
-            ['email' => 'admin@videohub.com'],
+            ['email' => 'admin@example.com'],
             [
                 'name' => 'Administrator',
-                'email' => 'admin@videohub.com',
-                'password' => Hash::make('admin123'),
+                'email' => 'admin@example.com',
+                'password' => Hash::make('password'),
                 'role' => 'admin',
                 'email_verified_at' => now(),
             ]
@@ -27,11 +27,11 @@ class DefaultUsersSeeder extends Seeder
 
         // Create default customer user
         User::firstOrCreate(
-            ['email' => 'customer@videohub.com'],
+            ['email' => 'customer1@example.com'],
             [
                 'name' => 'Customer Demo',
-                'email' => 'customer@videohub.com',
-                'password' => Hash::make('customer123'),
+                'email' => 'customer1@example.com',
+                'password' => Hash::make('password'),
                 'role' => 'customer',
                 'email_verified_at' => now(),
             ]
@@ -58,7 +58,7 @@ class DefaultUsersSeeder extends Seeder
         }
 
         $this->command->info('Default users created successfully!');
-        $this->command->info('Admin: admin@videohub.com / admin123');
-        $this->command->info('Customer: customer@videohub.com / customer123');
+        $this->command->info('Admin: admin@example.com / password');
+        $this->command->info('Customer: customer1@example.com / password');
     }
 }

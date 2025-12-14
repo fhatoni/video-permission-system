@@ -20,8 +20,8 @@ A simple video access management system built with Laravel. Administrators can m
 
 ```bash
 # Clone repository
-git clone https://github.com/yourusername/videohub.git
-cd videohub
+git clone https://github.com/fhatoni/video-permission-system.git
+cd video-permission-system
 
 # Install dependencies
 composer install
@@ -47,8 +47,8 @@ php artisan serve
 
 ## Default Login
 
-- **Admin**: admin@videohub.com / admin123
-- **Customer**: customer@videohub.com / customer123
+- **Admin**: email = admin@example.com / password = password
+- **Customer**: email = customer1@example.com / password = password
 
 ## Requirements
 
